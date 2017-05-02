@@ -4,17 +4,9 @@ Please check out the related work below.
 
 ## Table of contents
 
-### Application Documentation
-
-1. [High Level Architecture and Control Flow](./High-Level-Architecture-and-Control-Flow)
-2. [REST-API](./REST-API)
-3. [Partition Scheme](./Partition-Scheme)
-
-### Usage information
-
-1. [Installation](./Installation)
-2. [OS List](./OS-List)
-3. [Custom OS](./Custom-OS)
+1. [Functionality](./Functionality)
+2. [Getting Started](./Getting Started)
+3. [REST API](./REST API)
 
 ## Additional information
 
