@@ -26,7 +26,7 @@ Please check out the related work below.
 
 [TOSCA4IoT Engine and Service Template Examples](https://github.com/TimtationOne/TOSCA4IoT_Engine/)
 
-[TOSCA4IoT Android App](https://github.com/mmeissler/tosca4iotapp)
+[NOOBS4IoT](https://github.com/steilerDev/NOOBS4IoT/)
 
 [OpenTOSCA Project at the IAAS at the University of Stuttgart](https://github.com/OpenTOSCA)
 
