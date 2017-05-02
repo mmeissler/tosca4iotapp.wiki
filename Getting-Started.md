@@ -1,1 +1,2 @@
-Test
+To install the app on your Android device, download the APK file on your device and safe it. Before you can install the TOSCA4IoT app on you have to make sure that you allow to intall third-party apps on your device. Therefore go to Menu > Settings > Security > and allow to install apps from unkown sources other than the Google Play Store.
+To install the app just tap the file and confirm the dialog that you want to install the app.
