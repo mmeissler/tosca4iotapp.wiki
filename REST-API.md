@@ -1,1 +1,1 @@
-Link zu Tim
+The HTTP requests are send to the TOSCA4IoT engine in JSON, regarding the [specification of the TOSCA4IoT engine](https://github.com/TimtationOne/TOSCA4IoT_Engine/wiki/REST-API). Only mandatory can be entered and send to the TOSCA4IoT engine. 
