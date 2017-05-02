@@ -5,8 +5,8 @@ Please check out the related work below.
 ## Table of contents
 
 1. [Functionality](./Functionality)
-2. [Getting Started](./Getting Started)
-3. [REST API](./REST API)
+2. [Getting Started](./Getting-Started)
+3. [REST API](./REST-API)
 
 ## Additional information
 
